@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Green Club</title>
+  <meta name="description" content="Green Club – indoor plants, sturdy pots and plain-spoken care advice.">
+  <script>try{var t=localStorage.getItem("gc_theme");if(t?JSON.parse(t)==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.classList.add("dark")}catch(e){}</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="sr" href="#main">Skip to content</a>
+  <nav aria-label="Main" class="nav">
+    <a class="brand" href="home.html"><i>🌿</i> Green Club</a>
+    <ul id="nav-links"><li><a href="home.html" aria-current="page" class="on">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="care.html">Plant Care</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="login.html">Login</a></li></ul>
+    <div class="nav-actions">
+      <button class="icon-btn search-toggle" type="button" aria-label="Search" title="Search (press /)">🔍</button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn cart-toggle" type="button" aria-label="Open cart">🛒<span class="cart-count" aria-live="polite">0</span></button>
+      <button class="icon-btn burger" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <h1>A little greenhouse for every room.</h1>
+        <p>Indoor plants, sturdy pots and plain-spoken care advice, chosen to make everyday spaces calmer and greener.</p>
+        <div class="acts">
+          <a class="btn" href="shop.html">Shop plants</a>
+          <a class="btn ghost" href="care.html">Learn plant care</a>
+        </div>
+      </div>
+      <div class="window">
+        <span><img alt="Golden pothos plant" src="images/money-plant.webp" data-lightbox="hero"></span>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="strip">
+        <b>12 indoor plants</b>
+        <b>Care guide with every order</b>
+        <b>4.9 from 128 reviews</b>
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <div class="head">
+          <h2>Plants for every corner</h2>
+          <p>From low-maintenance desk plants to statement greenery.</p>
+        </div>
+        <div class="grid g3">
+          <article class="plant">
+            <div class="pic"><a href="shop.html?q=Snake%20Plant"><img alt="Snake plant" src="images/snake-plant.webp"></a></div>
+            <h3>Snake Plant</h3><p>Architectural leaves and an easy routine.</p>
+            <span class="price">From ₹399</span><span class="tag">Easy care</span>
+          </article>
+          <article class="plant">
+            <div class="pic"><a href="shop.html?q=Money%20Plant"><img alt="Money plant" src="images/money-plant.webp"></a></div>
+            <h3>Money Plant</h3><p>A classic trailing choice for shelves and desks.</p>
+            <span class="price">From ₹299</span><span class="tag">Popular</span>
+          </article>
+          <article class="plant">
+            <div class="pic"><a href="shop.html?q=Areca%20Palm"><img alt="Areca palm" src="images/areca-palm.webp"></a></div>
+            <h3>Areca Palm</h3><p>A fuller plant for bright living spaces.</p>
+            <span class="price">From ₹799</span><span class="tag">Statement</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="head">
+          <h2 id="gallery-title">Meet the collection</h2>
+          <p>Slide through our favourites, then click any image to see it larger.</p>
+        </div>
+        <div class="slider" aria-roledescription="carousel" aria-label="Featured plants">
+          <div class="slider-track">
+        <figure class="slide">
+          <img src="images/money-plant.webp" alt="Money Plant" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Money Plant</h3><p>A classic trailing choice for shelves and desks.</p><a class="btn" href="shop.html?q=Money%20Plant">Shop Money Plant · ₹299</a></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/snake-plant.webp" alt="Snake Plant" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Snake Plant</h3><p>Architectural leaves and an easy routine.</p><a class="btn" href="shop.html?q=Snake%20Plant">Shop Snake Plant · ₹399</a></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/areca-palm.webp" alt="Areca Palm" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Areca Palm</h3><p>A fuller plant for bright living spaces.</p><a class="btn" href="shop.html?q=Areca%20Palm">Shop Areca Palm · ₹799</a></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/peace-lily.webp" alt="Peace Lily" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Peace Lily</h3><p>Elegant flowering foliage that brightens any corner.</p><a class="btn" href="shop.html?q=Peace%20Lily">Shop Peace Lily · ₹599</a></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/rubber-plant.webp" alt="Rubber Plant" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Rubber Plant</h3><p>Glossy statement leaves for a bold look.</p><a class="btn" href="shop.html?q=Rubber%20Plant">Shop Rubber Plant · ₹899</a></figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="images/gerbera.webp" alt="Gerbera" data-lightbox="slider" loading="lazy">
+          <figcaption><h3>Gerbera</h3><p>Bright indoor colour all season long.</p><a class="btn" href="shop.html?q=Gerbera">Shop Gerbera · ₹499</a></figcaption>
+        </figure>
+          </div>
+          <button class="slider-btn prev" type="button" aria-label="Previous slide">&#10094;</button>
+          <button class="slider-btn next" type="button" aria-label="Next slide">&#10095;</button>
+          <div class="slider-dots"></div>
+        </div>
+        <div class="gallery-grid" aria-label="Plant gallery"><div class="thumb"><img src="images/snake-plant.webp" alt="Snake Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/money-plant.webp" alt="Money Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/aloe-vera.webp" alt="Aloe Vera" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/peace-lily.webp" alt="Peace Lily" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/spider-plant.webp" alt="Spider Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/zz-plant.webp" alt="ZZ Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/anthurium.webp" alt="Anthurium" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/rubber-plant.webp" alt="Rubber Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/jade-plant.webp" alt="Jade Plant" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/areca-palm.webp" alt="Areca Palm" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/gerbera.webp" alt="Gerbera" data-lightbox="gallery" loading="lazy"></div><div class="thumb"><img src="images/philodendron.webp" alt="Philodendron" data-lightbox="gallery" loading="lazy"></div></div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="band">
+        <h2>A little greenery changes a room.</h2>
+        <div>
+          <p>Green Club makes plant shopping approachable for beginners and experienced plant lovers alike.</p>
+          <br>
+          <a class="btn sun" href="about.html">Read our story</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap fgrid">
+      <div><h3>Green Club</h3><p>Thoughtfully selected indoor plants and simple care guidance for greener homes.</p></div>
+      <div><h3>Explore</h3><a href="shop.html">Shop</a><a href="care.html">Plant care</a><a href="reviews.html">Reviews</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <div><h3>Visit</h3><p>Rajkot, Gujarat, India</p><p>greenclub@google.com</p><p>+91 77779 93605</p></div>
+    </div>
+    <div class="wrap copy">&copy; <span class="year">2026</span> Green Club. All rights reserved.</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
